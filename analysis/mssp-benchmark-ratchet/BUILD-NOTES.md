@@ -628,3 +628,16 @@ Writing the pipeline before registration exposed gaps in the plan while it could
   the paper's next Zenodo release. The plan has not been started.
 - The name: it was first written under an `ARCHIVED/` folder with a timestamped name, then moved the same day to match
   the October file. An assessment that feeds the next revision is not archived material.
+
+## The journal's decision and the project's close (2026-12-16)
+
+- The outcome: BMC Health Services Research did not accept the paper after peer review. The reasons and the review stay
+  private, as for the earlier decision.
+- The author closed the project the same day: no further submission or revision.
+- What stays public: the Research Square preprint (doi:10.21203/rs.3.rs-11565926/v1), which cannot be withdrawn, the
+  paper repository and its Zenodo releases up to v1.3.1, and the post.
+- What was left undone: the independent assessment of 2026-11-10 is unanswered, and its revision plan was never
+  started, so no post hoc script was added here for it. Its concern about the registered spending estimate (H4) is
+  unverified and could be wrong.
+- If the project is resumed: the paper repository's README has a section "If resumed, start here". The first step is
+  one post hoc script in this folder's `posthoc/`, changing no registered file.
